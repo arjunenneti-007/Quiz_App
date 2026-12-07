@@ -1,0 +1,27 @@
+spring:
+  datasource:
+    url: jdbc:h2:mem:quiz_test_db;MODE=MySQL;DB_CLOSE_DELAY=-1
+    username: sa
+    password:
+    driver-class-name: org.h2.Driver
+
+  jpa:
+    hibernate:
+      ddl-auto: create-drop
+    show-sql: false
+
+  flyway:
+    enabled: false
+
+app:
+  jwt:
+    secret: test-only-256-bit-secret-key-for-automated-tests-1234567890
+    expiration-ms: 900000
+    refresh-expiration-ms: 604800000
+  cookie:
+    secure: false
+    same-site: Lax
+  admin-bootstrap:
+    name: Test Super Admin
+    email: superadmin@quizpro.edu
+    password: Admin@TestPassword123!

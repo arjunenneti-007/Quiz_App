@@ -1,0 +1,24 @@
+# Dependencies & Build Outputs
+node_modules/
+frontend/dist/
+frontend/.vite/
+backend/target/
+*.jar
+*.war
+
+# Environment & Secrets
+.env
+.env.local
+.env.*.local
+application-secret.yml
+
+# Logs & OS
+*.log
+.DS_Store
+Thumbs.db
+
+# IDE
+.idea/
+.vscode/
+*.iml
+*.swp
